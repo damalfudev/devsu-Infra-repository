@@ -1,0 +1,29 @@
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "production"
+project_name = "devsu-app"
+
+# Network Configuration
+vpc_cidr = "10.0.0.0/16"
+availability_zones = ["us-east-1a", "us-east-1b", "us-east-1c"]
+
+# EKS Configuration
+eks_node_instance_type = "t3.medium"
+eks_node_desired_size = 2
+eks_node_min_size = 2
+eks_node_max_size = 5
+
+# RDS Configuration
+rds_instance_class = "db.t3.micro"
+rds_allocated_storage = 20
+db_name = "devsu_app"
+db_username = "postgres"
+
+# GitHub Configuration
+github_owner = "your-github-username-or-org"
+github_repo = "your-repo-name"
+github_branch = "main"
+github_token = "your-github-personal-access-token"
+
+# PgAdmin Configuration
+pgadmin_email = "admin@example.com"
