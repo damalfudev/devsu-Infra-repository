@@ -16,14 +16,16 @@ eks_node_max_size = 5
 # RDS Configuration
 rds_instance_class = "db.t3.micro"
 rds_allocated_storage = 20
+rds_max_allocated_storage = 100
 db_name = "devsu_app"
 db_username = "postgres"
 
 # GitHub Configuration
-github_owner = "your-github-username-or-org"
-github_repo = "your-repo-name"
+# Note: GitHub authentication is handled via AWS CodeStar Connection
+# You'll need to manually approve the connection in AWS Console after first terraform apply
+github_owner = "your-github-username"
+github_repo = "your-repository-name"
 github_branch = "main"
-github_token = "your-github-personal-access-token"
 
 # PgAdmin Configuration
 pgadmin_email = "admin@example.com"
